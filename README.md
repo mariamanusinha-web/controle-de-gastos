@@ -1,47 +1,58 @@
-
 Controle de Gastos
 
-Sobre o projeto
-
-O Controle de Gastos é um sistema desenvolvido em C# que permite organizar e acompanhar movimentações financeiras, registrando receitas e despesas de forma simples por meio de um menu interativo no terminal.
+Projeto desenvolvido em C# com o objetivo de auxiliar no controle financeiro pessoal, permitindo registrar receitas e despesas, acompanhar o saldo e analisar os gastos.
 
 Funcionalidades
 
 - Cadastro de receitas e despesas.
-- Consulta dos lançamentos registrados.
-- Cálculo e exibição do saldo atual.
-- Visualização dos gastos separados por categoria.
-- Edição de lançamentos existentes.
-- Remoção de lançamentos.
-- Validação de dados, como valores, datas e campos obrigatórios.
-- Limpeza automática da tela ao retornar ao menu principal.
+- Registro de descrição, valor, data e categoria.
+- Consulta de todos os lançamentos cadastrados.
+- Edição individual de informações.
+- Remoção de lançamentos com confirmação.
+- Cálculo do saldo atual.
+- Consulta de gastos por categoria.
+- Padronização de categorias para evitar duplicações.
+- Painel financeiro com receitas, despesas e saldo.
+- Configuração de uma reserva financeira.
+- Cálculo do valor disponível para gastar.
+- Relatórios semanais, mensais e por período personalizado.
+- Comparação de receitas e despesas entre períodos.
+- Comparação dos gastos por categoria.
+- Salvamento automático dos dados em arquivo JSON.
+- Recuperação dos dados ao iniciar o programa.
+- Interface no terminal com cores para facilitar a visualização.
 
 Tecnologias utilizadas
 
 - C#
-- .NET
-- Aplicação de console.
-
-Organização do projeto
-
-- "Program.cs": contém o menu principal e a interação com o usuário.
-- "Lancamento.cs": define a classe de lançamento e suas propriedades.
-- "Carteira.cs": reúne os métodos responsáveis pelo gerenciamento dos lançamentos e pelos cálculos financeiros.
+- .NET 11
+- Visual Studio Code
+- JSON para armazenamento dos dados.
 
 Como executar
 
-1. Abra o projeto no Visual Studio ou no VS Code.
-2. Abra o terminal na pasta do projeto.
-3. Execute o comando:
+1. Tenha o .NET 11 instalado.
+2. Abra a pasta do projeto no Visual Studio Code.
+3. Abra o terminal.
+4. Execute o comando:
 
 dotnet run
 
-Observação
+O menu principal será exibido no terminal.
 
-Os lançamentos são armazenados temporariamente durante a execução do programa. Ao encerrar o sistema, os dados cadastrados não são salvos permanentemente.
+Estrutura do projeto
 
-O projeto também passou por testes de funcionamento e validação, incluindo situações como datas inválidas, valores negativos e campos vazios.
+- "Program.cs": contém o menu principal e a interação com o usuário.
+- "Carteira.cs": gerencia os lançamentos e realiza os cálculos financeiros.
+- "Lancamento.cs": representa as receitas e despesas.
+- "Reserva.cs": gerencia o planejamento da reserva financeira.
+- "Relatorio.cs": realiza os cálculos e comparações dos períodos.
+- "Armazenamento.cs": salva e recupera os dados em JSON.
+
+Armazenamento
+
+Os lançamentos e as configurações da reserva são salvos automaticamente em um arquivo JSON, permitindo recuperar os dados ao executar o programa novamente.
 
 Objetivo
 
-O objetivo do projeto é aplicar os conhecimentos de programação em C#, utilizando classes, métodos, listas, estruturas condicionais e validações para desenvolver uma aplicação prática de controle financeiro.
+Este projeto foi desenvolvido como prática de programação orientada a objetos, utilização de classes e métodos, validação de dados, manipulação de listas e armazenamento de informações em C#.
